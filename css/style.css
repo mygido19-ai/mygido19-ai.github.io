@@ -262,7 +262,7 @@ body.menu-open .mobile-nav { opacity: 1; visibility: visible; transform: none; }
    ============================================================ */
 .hero {
   padding-top: calc(var(--header-h) + clamp(44px, 5.6vw, 80px));
-  padding-bottom: clamp(28px, 4vw, 48px);
+  padding-bottom: clamp(20px, 2.2vw, 32px);
 }
 /* meta line: eyebrow on the left, discipline tags on the right */
 .hero-top {
@@ -465,7 +465,7 @@ body.menu-open .mobile-nav { opacity: 1; visibility: visible; transform: none; }
    About
    ============================================================ */
 .about {
-  padding: clamp(64px, 9vw, 130px) 0;
+  padding: clamp(48px, 5.5vw, 84px) 0 clamp(64px, 9vw, 130px);
   border-top: 1px solid var(--line);
   background: var(--bg);
 }
