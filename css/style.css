@@ -133,7 +133,7 @@ button {
   align-items: center;
   transition: height 0.35s var(--ease), background-color 0.35s var(--ease),
     box-shadow 0.35s var(--ease), border-color 0.35s var(--ease);
-  border-bottom: 1px solid transparent;
+  border-bottom: 1px solid var(--line);
 }
 .site-header.is-scrolled {
   height: 62px;
